@@ -1,0 +1,59 @@
+$ GUESS_SEED=42 python3 number_guessing_game.py
+
+Welcome to the Number Guessing Game!
+I pick a secret number, you hunt it down with hints.
+
+  1. Play a game
+  2. How to play
+  3. Best scores
+  4. Reset scores
+  5. Exit
+Enter choice (1-5): Please enter a number from 1 to 5.
+
+  1. Play a game
+  2. How to play
+  3. Best scores
+  4. Reset scores
+  5. Exit
+Enter choice (1-5): 
+Choose a difficulty:
+  1. Easy    1-50, 10 attempts
+  2. Medium  1-100, 8 attempts
+  3. Hard    1-500, 10 attempts
+  4. Expert  1-1000, 12 attempts
+  5. Back to menu
+Enter choice (1-5): 
+Medium game: I am thinking of a number between 1 and 100.
+You have 8 attempts. Type Q to give up.
+Guess 1 of 8 (8 left): 'abc' is not a whole number. Try again.
+Guess 1 of 8 (8 left): Too low - go higher (cold).
+Guess 2 of 8 (7 left): You already tried 50 - that does not use an attempt.
+Guess 2 of 8 (7 left): Too low - go higher (warm).
+Guess 3 of 8 (6 left): Too high - go lower (warm).
+Guess 4 of 8 (5 left): 
+Correct! The number was 82.
+You got it in 4 attempt(s), time 0:00.
+***  Outstanding! You beat even a perfect halving strategy.
+Your guesses: 50, 75, 90, 82
+New best score for Medium!
+
+  1. Play a game
+  2. How to play
+  3. Best scores
+  4. Reset scores
+  5. Exit
+Enter choice (1-5): 
+Best scores (fewest attempts):
+  Easy    1-50: not won yet
+  Medium  1-100: 4 attempt(s) on 2026-12-18
+  Hard    1-500: not won yet
+  Expert  1-1000: not won yet
+
+Lifetime: 1 game(s), 1 win(s) (100% win rate), average 4.0 attempts per game.
+
+  1. Play a game
+  2. How to play
+  3. Best scores
+  4. Reset scores
+  5. Exit
+Enter choice (1-5): Thanks for playing. Goodbye!
